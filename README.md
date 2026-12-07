@@ -1,2 +1,9 @@
-# VetAIMS
-Veterinary Anaesthesia Information Management System — Specialist Clinical Edition. Developed by Joseph AU.
+# VetAIMS — Specialist Clinical Edition
+
+Veterinary Anaesthesia Information Management System · v0.3.7
+
+By Joseph AU, RVN AVN CertVNECC cVBL HABc FFCP HUB-CMI · Certified RECOVER BLS/ALS Instructor
+
+**Evaluation prototype — fictional cases only. Not approved for clinical use.**
+
+Static PWA, no patient database on the host. See [deployment and validation instructions](README.txt). Never commit patient records or case backups.

@@ -1,0 +1,25 @@
+{
+  "id": "./",
+  "name": "VetAIMS | Veterinary Anaesthesia Information Management System",
+  "short_name": "VetAIMS",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#edf2f5",
+  "theme_color": "#17374b",
+  "icons": [
+    {
+      "src": "icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    }
+  ],
+  "description": "Veterinary anaesthesia and perioperative care \u00b7 Specialist Clinical Edition \u00b7 Evaluation prototype"
+}
