@@ -1,5 +1,5 @@
 const PREFIX = 'vetaims-static:' + self.registration.scope + ':';
-const CACHE = PREFIX + '0.3.8';
+const CACHE = PREFIX + '0.3.17';
 const FILES = ['./', './index.html', './manifest.webmanifest', './pwa.js', './icon-192.png', './icon-512.png'].map(p => new URL(p,self.registration.scope).href);
 self.addEventListener('install', event => event.waitUntil((async()=>{
   const cache=await caches.open(CACHE);
