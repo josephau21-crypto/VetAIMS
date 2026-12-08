@@ -1,9 +1,30 @@
 # VetAIMS — Specialist Clinical Edition
 
-Veterinary Anaesthesia Information Management System · v0.3.8
+Veterinary Anaesthesia Information Management System · v0.3.17
 
 By Joseph AU, RVN AVN CertVNECC cVBL HABc FFCP HUB-CMI · Certified RECOVER BLS/ALS Instructor
 
 **Evaluation prototype — fictional cases only. Not approved for clinical use.**
 
 Static PWA, no patient database on the host. See [deployment and validation instructions](README.txt). Never commit patient records or case backups.
+
+V0.3.9: protocol stages share the actual administration log with Tab 5. Plans are separate; optional calculated delivered dose is based on entered actual concentration, volume and recorded weight. Regional technique and site are documented per administration. No prescribing or local anaesthetic cumulative safety limits are provided. Evaluation only.
+
+V0.3.10: Tabs 2 and 3 use independently collapsible sections, closed on a fresh launch or different case, with expand/collapse all and live AVA status counts. Protocol headings show actual administration counts. Unsaved medication drafts remain visible; report content is independent of screen collapse state. No change to patient data format or clinical calculations.
+
+V0.3.17: Structured shared medication entry: grouped generic name picker with editable drug name, actual strength and unit, actual dose and unit, route, administration time and staff. Optional arithmetic check from actual concentration and volume; % w/v conversion only for verified weight/volume preparations. No recommended doses or default concentrations. Legacy fields retained. Evaluation only.
+
+V0.3.17: Tab 10 remains visible but the dosing library is excluded from this public evaluation edition pending publication-permission and clinical review.
+
+
+
+V0.3.17 — Save feedback fix: Manual Save buttons now report local storage write/read-back confirmation or failure beside the case header and archive. Reviewed cases can be saved without unlocking them. Backup and restore procedures remain unchanged.
+
+
+V0.3.17 — Required fields: red asterisks mark patient name, MRN, documented by, reviewed by and review date/time; Tab 4 marks the saved monitoring observation requirement. Tab 8 shows live readiness, links to missing fields, and outstanding drafts. Whitespace-only identity/sign-off entries are not accepted. Existing clinical finalisation requirements, infusion confirmation, data format and clinical calculations otherwise unchanged.
+
+
+V0.3.17 experimental offline monitor capture: Tab 4 > Scan patient monitor. Choose or capture a JPEG/PNG, select a parameter, then draw tightly around its isolated number (or tap two corners). The bundled numerical template matcher works locally without Tesseract.js, network, API key or image upload. It does not perform whole-screen OCR or infer labels. Read marked areas and optionally reuse them on the same case only with identical framing/layout. No photos or region definitions are permanently stored. Uncertain values remain blank; manual edits are supported. Explicitly verify every entered reading, units, BP source and observation time, then transfer to the unsaved grid entry and save normally. Do not use for clinical documentation until validated on actual monitors, devices, and workflows. No validated accuracy or time savings. Public evaluation with fictional cases only; reference dosing library excluded.
+
+
+V0.3.17 report preview: Report / PDF opens a complete local preview. Print / Save PDF invokes the browser print sheet; Download report (HTML) and Share report file (HTML, where supported) export a self-contained, script-free report. HTML is not PDF. iPad Home Screen printing can fail; export a backup before moving between browser storage contexts. Verify all output pages and do not share patient files to unapproved destinations. Physical iPad testing pending.
