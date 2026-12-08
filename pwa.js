@@ -20,7 +20,7 @@
     });
     document.addEventListener('visibilitychange',()=>{if(document.visibilityState==='visible'&&navigator.onLine)registration.update().catch(()=>{});});
     await navigator.serviceWorker.ready;
-    const cache=await caches.open('vetaims-static:'+registration.scope+':0.3.8');
+    const cache=await caches.open('vetaims-static:'+registration.scope+':0.3.17');
     const needed=['./','./index.html','./manifest.webmanifest','./pwa.js','./icon-192.png','./icon-512.png'];
     ready=!!navigator.serviceWorker.controller&&(await Promise.all(needed.map(p=>cache.match(new URL(p,registration.scope).href)))).every(Boolean);
     status();
