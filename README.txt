@@ -1,4 +1,4 @@
-VETAIMS v0.3.17 — PWA EVALUATION PACKAGE
+VETAIMS v0.3.19 — PWA EVALUATION PACKAGE
 By Joseph AU, RVN AVN CertVNECC cVBL HABc FFCP HUB-CMI · Certified RECOVER BLS/ALS Instructor
 
 DEPLOYMENT (IT / administrator)
@@ -44,3 +44,7 @@ V0.3.17 experimental offline monitor capture: Tab 4 > Scan patient monitor. Choo
 
 
 V0.3.17 report preview: Report / PDF opens a complete local preview. Print / Save PDF invokes the browser print sheet; Download report (HTML) and Share report file (HTML, where supported) export a self-contained, script-free report. HTML is not PDF. iPad Home Screen printing can fail; export a backup before moving between browser storage contexts. Verify all output pages and do not share patient files to unapproved destinations. Physical iPad testing pending.
+
+V0.3.18 — Update manager: network-only version.json check, explicit backup confirmation and guarded install/restart. Finish clinical work, review the current case, resolve unfinished entries and close every other VetAIMS window before installing. For old cached editions, open update.html at the existing HTTPS application URL in the same browser/storage context; an installed PWA may have separate storage. Never clear website data or uninstall before verifying backups. No automatic forced activation or patient-data transfer. The browser may activate a waiting worker normally after all windows close. Mixed-release cache downloads are rejected. For every future release, bump VERSION in sw.js and pwa.js, the index.html release meta marker and version.json together. Physical iPad and end-to-end service worker testing remain pending; evaluation only.
+
+V0.3.19: independently sourced evaluation starter library (27 entries); separate local clinic formulary import, editing, review attestation and export. No licensed textbook content included in public package. Formulary stored separately from cases; export separately before changing storage context. Typed reviewer is not authentication. Clinical validation and real-device PWA tests pending.
