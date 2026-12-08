@@ -1,6 +1,6 @@
 # VetAIMS — Specialist Clinical Edition
 
-Veterinary Anaesthesia Information Management System · v0.3.7
+Veterinary Anaesthesia Information Management System · v0.3.8
 
 By Joseph AU, RVN AVN CertVNECC cVBL HABc FFCP HUB-CMI · Certified RECOVER BLS/ALS Instructor
 
