@@ -1,5 +1,5 @@
 (()=>{
-  const VERSION='0.3.31';
+  const VERSION='0.3.33';
   const status=document.getElementById('pwaStatus'),msg=document.getElementById('updateStatus'),check=document.getElementById('checkUpdate'),install=document.getElementById('installUpdate');
   if(!status||!msg||!check||!install)return;
   const recovery=location.pathname.endsWith('/update.html');
