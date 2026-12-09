@@ -1,4 +1,4 @@
-const VERSION='0.3.23';
+const VERSION='0.3.24';
 const PREFIX='vetaims-static:'+self.registration.scope+':';
 const CACHE=PREFIX+VERSION;
 const FILES=['./','./index.html','./manifest.webmanifest','./pwa.js','./icon-192.png','./icon-512.png'].map(p=>new URL(p,self.registration.scope).href);

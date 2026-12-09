@@ -1,12 +1,12 @@
 # VetAIMS — Specialist Clinical Edition
 
-Veterinary Anaesthesia Information Management System · v0.3.23 · Clinical Pilot
+Veterinary Anaesthesia Information Management System · v0.3.24 · Clinical Pilot
 
 By Joseph AU, RVN AVN CertVNECC cVBL HABc FFCP HUB-CMI · Certified RECOVER BLS/ALS Instructor
 
 ## Release notes
 
-V0.3.23 updates interface and report wording for the clinical pilot phase and removes the two built-in sample-case launchers. Existing case data, import schema, local storage key, medication references and clinical calculations are unchanged. Existing sample records are not renamed or deleted. The public package excludes the private Plumb’s-derived library.
+V0.3.24 adds per-case Standard (14 checks, three checkpoints), Comprehensive AVA (existing checklist) and Hospital-specific (external SOP reference and three stage attestations) workflows. Select a workflow in Tab 2; previously recorded legacy and alternative checklist findings are preserved and included in reports when recorded. New final reviews require a selected workflow; incomplete documentation or recorded concerns require a reviewer rationale, not automatic confirmation or resolution. Previously reviewed records remain locked. No change to schema version, storage key, dosing reference data or core monitoring. New optional safetyWorkflow fields are included in JSON backups; older versions may not display them. No QR sharing or remote viewing in this release. Clinical and device acceptance remain pending. The public package excludes the private Plumb’s-derived library.
 
 ## Deployment and migration
 
