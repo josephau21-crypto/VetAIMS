@@ -1,6 +1,6 @@
 # VetAIMS — Specialist Clinical Edition
 
-Veterinary Anaesthesia Information Management System · v0.3.27 · Clinical Pilot
+Veterinary Anaesthesia Information Management System · v0.3.30 · Clinical Pilot
 
 By Joseph AU, RVN AVN CertVNECC cVBL HABc FFCP HUB-CMI · Certified RECOVER BLS/ALS Instructor
 
@@ -29,3 +29,9 @@ For every subsequent release, bump the release meta marker, pwa.js, sw.js and ve
 V0.3.27: Compact calculator controls, fixed desktop reference columns and responsive stacked cards at widths ≤900px. Reference volume/rate remains available independently of optional selected dose. Only below-reference IV propofol/alfaxalone induction arithmetic can be explicitly authorised with rationale; all upper-range, special-regimen and unreviewed clinic restrictions remain. No medication order or pump setting is generated.
 
 V0.3.27 — Rapid Clinical Entry: single-tap safety statuses and short clinical choice lists, keyboard-accessible segmented controls, numeric keypad hints, original select values and save/draft events preserved. Long lists remain native selects. No bulk confirmation or new clinical defaults. Includes V0.3.26 calculator safeguards and responsive layout. Real-device and clinical acceptance remain pending.
+
+V0.3.28 — Infusion Workflow Optimisation: removes nine legacy manual infusion inputs from new grid observations; preserves original fields on historical records and drafts. Read-only summary shows structured settings effective at the observation timestamp, not live pump readings; a shortcut opens the existing infusion manager and restores the observation draft. Historical manual values remain in reports separately from managed totals. No changes to medication references, infusion history schema, dose calculations, or archive storage key. Clinical and physical device acceptance remain pending.
+
+V0.3.30 — Compact Clinical Entry: restricts single-tap segmented selection buttons to Tab 2 safety workflow and checklist statuses. Restores original native dropdowns for grid observations and other clinical choice lists; numeric keypad hints retained. V0.3.28 infusion summary, draft preservation and historical infusion reporting retained. No changes to case schema, storage keys, clinical choices or dosing libraries. Physical-device and clinical acceptance remain pending.
+
+V0.3.30 — Clinical Streamlining: retires redundant new-entry fields in assessment, monitoring and recovery; historical values remain read-only where recorded. Removes managed CRI actions from general medication entry, retaining actual bolus, fluid/blood and other administrations. Structured infusion history is authoritative for managed channels. Protocol reports contain administration counts and one detailed medication log; recovery observations print once. Optional empty administrative fields omitted, essential missing fields and safety findings retained. No automatic archive deletion; schema and storage keys unchanged. Clinical and physical-device acceptance remain pending.
