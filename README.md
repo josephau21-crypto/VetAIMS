@@ -1,6 +1,6 @@
 # VetAIMS — Specialist Clinical Edition
 
-Veterinary Anaesthesia Information Management System · v0.3.19
+Veterinary Anaesthesia Information Management System · v0.3.17
 
 By Joseph AU, RVN AVN CertVNECC cVBL HABc FFCP HUB-CMI · Certified RECOVER BLS/ALS Instructor
 
@@ -31,4 +31,10 @@ V0.3.17 report preview: Report / PDF opens a complete local preview. Print / Sav
 
 V0.3.18 — Update manager: network-only version.json check, explicit backup confirmation and guarded install/restart. Finish clinical work, review the current case, resolve unfinished entries and close every other VetAIMS window before installing. For old cached editions, open update.html at the existing HTTPS application URL in the same browser/storage context; an installed PWA may have separate storage. Never clear website data or uninstall before verifying backups. No automatic forced activation or patient-data transfer. The browser may activate a waiting worker normally after all windows close. Mixed-release cache downloads are rejected. For every future release, bump VERSION in sw.js and pwa.js, the index.html release meta marker and version.json together. Physical iPad and end-to-end service worker testing remain pending; evaluation only.
 
-V0.3.19: independently sourced evaluation starter library (27 entries); separate local clinic formulary import, editing, review attestation and export. No licensed textbook content included in public package. Formulary stored separately from cases; export separately before changing storage context. Typed reviewer is not authentication. Clinical validation and real-device PWA tests pending.
+V0.3.20: independently sourced evaluation starter library (27 entries); separate local clinic formulary import, editing, review attestation and export. No licensed textbook content included in public package. Formulary stored separately from cases; export separately before changing storage context. Typed reviewer is not authentication. Clinical validation and real-device PWA tests pending.
+
+V0.3.20: public library expanded to 39 entries from 27. Added feline sedation/co-induction and analgesia from AAFP 2018, ISFM 2022, and ketamine adjunctive perioperative guidance from WSAVA Table 16. Guideline and product label source types explicitly labelled. New entries have automatic arithmetic disabled pending review. No private textbook data in this package.
+
+V0.3.22: eligible reference arithmetic, selected-dose volume and final-concentration infusion rate calculators. No defaults or order transfer. Maximum total doses and unreviewed local formulary arithmetic remain blocked. Source ranges unchanged; independent clinical validation pending.
+
+V0.3.22 — Master archive: universal multi-file JSON import (schema 1 individual cases, JA-archive/AMAH-archive and encrypted V0.3.22 archives). Preview new/identical/differing/invalid; matching IDs are compared ignoring update timestamp and source metadata. Existing reviewed/current cases cannot be replaced; preserve both creates a separate ID for reconciliation. Existing drafts may be replaced only by explicit choice; backup first. Source profiles and import history are local, descriptive, not authenticated. Date-range export filters procedure date. Optional encrypted JSON uses Web Crypto AES-256-GCM, PBKDF2-SHA256 600,000 iterations, random salt and IV; password loss is unrecoverable. Export encryption does not protect browser data. File transfer is manual, not sync; local storage capacity and actual device testing remain limitations. Use fictional data; clinical/security validation pending.
