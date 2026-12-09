@@ -1,12 +1,12 @@
 # VetAIMS — Specialist Clinical Edition
 
-Veterinary Anaesthesia Information Management System · v0.3.25 · Clinical Pilot
+Veterinary Anaesthesia Information Management System · v0.3.27 · Clinical Pilot
 
 By Joseph AU, RVN AVN CertVNECC cVBL HABc FFCP HUB-CMI · Certified RECOVER BLS/ALS Instructor
 
 ## Release notes
 
-V0.3.25 retains two selectable safety workflows: Standard (14 checks) and Comprehensive AVA (48 checks). AVA sections display in chronological order without changing original group or item identifiers. Hospital-specific workflow is retired for new selections; historical attestations and concerns remain readable in existing records and reports and legacy imports remain valid. Drafts using the retired workflow must select Standard or AVA before a new review. Existing reviewed records are not changed. No change to archive schema, storage key, reference doses or clinical calculations. Clinical and device acceptance testing remains pending. The public package excludes the private Plumb’s-derived library.
+V0.3.27 retains two selectable safety workflows: Standard (14 checks) and Comprehensive AVA (48 checks). AVA sections display in chronological order without changing original group or item identifiers. Hospital-specific workflow is retired for new selections; historical attestations and concerns remain readable in existing records and reports and legacy imports remain valid. Drafts using the retired workflow must select Standard or AVA before a new review. Existing reviewed records are not changed. No change to archive schema, storage key, reference doses or clinical calculations. Clinical and device acceptance testing remains pending. The public package excludes the private Plumb’s-derived library.
 
 ## Deployment and migration
 
@@ -25,3 +25,7 @@ Clinical, pharmacological, security and physical-device acceptance testing remai
 Open the approved HTTPS address in Safari, use Share > Add to Home Screen, and launch while online. Verify offline launch, record persistence after restart, backup and restore, print/share, and controlled update using acceptance-test records. Close every other app window before installing updates. The ZIP is a deployment package, not an iPad application.
 
 For every subsequent release, bump the release meta marker, pwa.js, sw.js and version.json together and publish all assets atomically. The service worker rejects mixed versions and does not intentionally force activation during active work.
+
+V0.3.27: Compact calculator controls, fixed desktop reference columns and responsive stacked cards at widths ≤900px. Reference volume/rate remains available independently of optional selected dose. Only below-reference IV propofol/alfaxalone induction arithmetic can be explicitly authorised with rationale; all upper-range, special-regimen and unreviewed clinic restrictions remain. No medication order or pump setting is generated.
+
+V0.3.27 — Rapid Clinical Entry: single-tap safety statuses and short clinical choice lists, keyboard-accessible segmented controls, numeric keypad hints, original select values and save/draft events preserved. Long lists remain native selects. No bulk confirmation or new clinical defaults. Includes V0.3.26 calculator safeguards and responsive layout. Real-device and clinical acceptance remain pending.
